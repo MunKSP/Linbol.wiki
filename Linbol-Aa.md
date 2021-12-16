@@ -1,5 +1,5 @@
 # General
-### Linbol-A stats
+### Linbol-Aa stats
 * Radius: 74 120 km
 * Mass: 1.17 Sun
 * geeASL: 25.5
@@ -8,7 +8,7 @@
 
 
 # Info
-Things interesting about Linbol-A.
+Things interesting about Linbol-Aa.
 ## Characteristics
 It is larger than the sun, with an age of just two million years though, smaller than stars of same spectral class amd solar age.  It's The largest star in this star system, which has one planet and one moon, thus super indev.
 ## Brightness
