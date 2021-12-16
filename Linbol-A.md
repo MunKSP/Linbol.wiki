@@ -1,3 +1,4 @@
+# General
 ### Linbol-A stats
 * Radius: 74 120 km
 * Mass: 1.17 Sun
