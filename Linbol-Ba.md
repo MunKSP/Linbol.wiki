@@ -8,7 +8,7 @@
 
 
 # Info
-Things interesting about Linbol-A.
+Things interesting about Linbol-Ba.
 ## Characteristics
 A k star.  K4V star like Epsilon Eriandi
 ## Brightness
