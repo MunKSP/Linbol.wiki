@@ -4,6 +4,8 @@ Mass: 1.17 Sun
 geeASL: 25.5
 Temperature: 6278K (F7)
 Luminosity: 1.7 Sun
+***
+
 # Info
 Things interesting about Linbol-A.
 ## Characteristics
