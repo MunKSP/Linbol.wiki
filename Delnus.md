@@ -1,5 +1,5 @@
 # General
-### Wesboun Stats
+### Delnus Stats
 * Radius: 450 km
 * gee: 0.5 g
 
